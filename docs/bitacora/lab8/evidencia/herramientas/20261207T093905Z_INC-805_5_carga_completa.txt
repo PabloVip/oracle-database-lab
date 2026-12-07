@@ -1,0 +1,20 @@
+== EVIDENCIA alumno=E065 hora=2026-12-07T09:39:05Z origen=t8/INC-805_5_carga_completa
+== EVIDENCIA contenedor=97a77b58859a dbid=1509902213 arranque=2026-12-07T09:34:15 scn=5431189
+
+PL/SQL procedure successfully completed.
+
+Elapsed: 00:00:00.00
+
+200000 rows updated.
+
+Elapsed: 00:00:00.52
+
+ USED_UBLK	   MB  USED_UREC
+---------- ---------- ----------
+      3923	 30.6	   11766
+
+Elapsed: 00:00:00.03
+
+Rollback complete.
+
+Elapsed: 00:00:00.40

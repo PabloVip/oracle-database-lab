@@ -1,0 +1,16 @@
+== EVIDENCIA alumno=E065 hora=2026-12-07T09:36:25Z origen=t8/INC-807_1_mantenimiento_tal_cual
+== EVIDENCIA contenedor=97a77b58859a dbid=1509902213 arranque=2026-12-07T09:34:15 scn=5429430
+-- mantenimiento_807.sql · ventana del sábado: ampliar PAGO_PENDIENTE.ESTADO a 12 caracteres (ejecutar como U8)
+ALTER TABLE pago_pendiente MODIFY (estado VARCHAR2(12));
+-----
+ALTER TABLE pago_pendiente MODIFY (estado VARCHAR2(12))
+*
+ERROR at line 1:
+ORA-00054: Failed to acquire a lock (Type: "TM", Name: "DML", Description:
+"Synchronizes accesses to an object") because it is currently held by another
+session. The resource being locked can be identified by 74031 ("Table") and 0
+("operation")
+Help: https://docs.oracle.com/error-help/db/ora-00054/
+
+
+Elapsed: 00:00:00.03

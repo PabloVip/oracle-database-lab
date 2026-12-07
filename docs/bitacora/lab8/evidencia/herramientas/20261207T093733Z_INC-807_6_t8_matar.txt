@@ -1,0 +1,3 @@
+== EVIDENCIA alumno=E065 hora=2026-12-07T09:37:33Z origen=t8/INC-807_6_t8_matar
+== EVIDENCIA contenedor=97a77b58859a dbid=1509902213 arranque=2026-12-07T09:34:15 scn=5429494
+Terminada la sesión 175,5436 (U8 · INC-807 · cobro). Su transacción se deshace.

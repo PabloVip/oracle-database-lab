@@ -1,0 +1,17 @@
+== EVIDENCIA alumno=E065 hora=2026-12-07T09:37:23Z origen=t8/INC-807_5_ddl_lock_timeout_30
+== EVIDENCIA contenedor=97a77b58859a dbid=1509902213 arranque=2026-12-07T09:34:15 scn=5429474
+
+Session altered.
+
+Elapsed: 00:00:00.01
+ALTER TABLE pago_pendiente MODIFY (estado VARCHAR2(12))
+*
+ERROR at line 1:
+ORA-00054: Failed to acquire a lock (Type: "TM", Name: "DML", Description:
+"Synchronizes accesses to an object") because it is currently held by another
+session. The resource being locked can be identified by 74031 ("Table") and 0
+("operation")
+Help: https://docs.oracle.com/error-help/db/ora-00054/
+
+
+Elapsed: 00:00:30.01

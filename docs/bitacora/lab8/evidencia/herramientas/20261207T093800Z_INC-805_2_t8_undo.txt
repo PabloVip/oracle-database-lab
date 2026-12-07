@@ -1,0 +1,24 @@
+== EVIDENCIA alumno=E065 hora=2026-12-07T09:38:00Z origen=t8/INC-805_2_t8_undo
+== EVIDENCIA contenedor=97a77b58859a dbid=1509902213 arranque=2026-12-07T09:34:15 scn=5429752
+
+NAME                         VALUE
+---------------------------- --------------------
+temp_undo_enabled            FALSE
+undo_retention               900
+undo_tablespace              UNDO_L8
+
+TABLESPACE_N         MB AUT     MAX_MB RETENTION
+------------ ---------- --- ---------- -----------
+UNDOTBS1            485 YES   33554432 NOGUARANTEE
+UNDO_L8              10 NO           0 NOGUARANTEE
+
+TABLESPACE_N STATUS            MB
+------------ --------- ----------
+UNDOTBS1     EXPIRED        359.3
+UNDOTBS1     UNEXPIRED       21.2
+UNDO_L8      EXPIRED           .6
+UNDO_L8      UNEXPIRED        8.4
+
+DESDE HASTA   UNDOBLKS   TXNCOUNT MAXQUERYLEN RETENCION_AJUSTADA  ORA_01555  ORA_30036
+----- ----- ---------- ---------- ----------- ------------------ ---------- ----------
+09:34 09:37       1040        408           0                900          0          1

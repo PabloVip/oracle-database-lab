@@ -1,0 +1,6 @@
+== EVIDENCIA alumno=E065 hora=2026-12-07T09:36:30Z origen=t8/INC-807_3_t8_bloqueos
+== EVIDENCIA contenedor=97a77b58859a dbid=1509902213 arranque=2026-12-07T09:34:15 scn=5429436
+
+== Árbol de bloqueos (raíz = bloqueador; debajo, quien le espera)
+
+== Bloqueadores raíz y la orden para terminarlos (compruébalo antes: su transacción se DESHARÁ)
