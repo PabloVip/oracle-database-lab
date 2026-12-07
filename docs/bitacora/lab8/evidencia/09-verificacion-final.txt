@@ -1,4 +1,4 @@
-######## Verificación final del Laboratorio 8 · alumno E065 · 2026-12-07 10:41
+######## Verificación final del Laboratorio 8 · alumno E065 · 2026-12-07 10:48
 == Parte A · Punto de partida ==
   [OK]    ESTUDIANTE=E065 en config/.env
   [OK]    CDB abierta (READWRITE)
