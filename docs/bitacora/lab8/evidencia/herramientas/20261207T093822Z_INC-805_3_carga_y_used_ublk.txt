@@ -1,0 +1,27 @@
+== EVIDENCIA alumno=E065 hora=2026-12-07T09:38:22Z origen=t8/INC-805_3_carga_y_used_ublk
+== EVIDENCIA contenedor=97a77b58859a dbid=1509902213 arranque=2026-12-07T09:34:15 scn=5429850
+
+Session altered.
+
+muestras con la carga viva: 12
+máximo USED_UBLK antes de fallar: 938 bloques (7.3 MB) · USED_UREC: 108424
+
+PL/SQL procedure successfully completed.
+
+--- la carga (sesión U8) ---
+
+PL/SQL procedure successfully completed.
+
+Elapsed: 00:00:00.01
+UPDATE movimiento SET relleno = REVERSE(relleno)
+*
+ERROR at line 1:
+ORA-30036: unable to extend segment by 8 in undo tablespace 'UNDO_L8'
+Help: https://docs.oracle.com/error-help/db/ora-30036/
+
+
+Elapsed: 00:00:01.13
+
+Rollback complete.
+
+Elapsed: 00:00:00.02

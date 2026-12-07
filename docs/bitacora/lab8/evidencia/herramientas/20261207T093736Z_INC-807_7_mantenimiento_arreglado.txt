@@ -1,0 +1,34 @@
+== EVIDENCIA alumno=E065 hora=2026-12-07T09:37:36Z origen=t8/INC-807_7_mantenimiento_arreglado
+== EVIDENCIA contenedor=97a77b58859a dbid=1509902213 arranque=2026-12-07T09:34:15 scn=5429504
+-- mantenimiento_807.sql · ventana del sábado: ampliar PAGO_PENDIENTE.ESTADO a 12 caracteres (ejecutar como U8)
+-- Cambio INC-807: el DDL espera hasta 60 s a que terminen los cobros en curso en vez de fallar al instante con ORA-00054
+ALTER SESSION SET ddl_lock_timeout = 60;
+ALTER TABLE pago_pendiente MODIFY (estado VARCHAR2(12));
+-----
+
+Session altered.
+
+Elapsed: 00:00:00.00
+
+Table altered.
+
+Elapsed: 00:00:00.13
+
+COLUMN_NAME
+--------------------------------------------------------------------------------
+DATA_TYPE
+--------------------------------------------------------------------------------
+DATA_LENGTH
+-----------
+ESTADO
+VARCHAR2
+	 12
+
+
+Elapsed: 00:00:00.14
+
+   ID_PAGO ESTADO
+---------- ------------
+	 6 PENDIENTE
+
+Elapsed: 00:00:00.02

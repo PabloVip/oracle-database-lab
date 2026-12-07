@@ -1,0 +1,40 @@
+== EVIDENCIA alumno=E065 hora=2026-12-07T09:36:40Z origen=t8/INC-807_4_sesion_cobro
+== EVIDENCIA contenedor=97a77b58859a dbid=1509902213 arranque=2026-12-07T09:34:15 scn=5429452
+
+Session altered.
+
+
+       SID    SERIAL# MODULE   ACTION	STATUS	 SEG_INACTIVA EVENT			   PREV_SQL
+---------- ---------- -------- -------- -------- ------------ ---------------------------- --------------------------------------------------------------
+       175	 5436 INC-807  cobro	INACTIVE	   23 SQL*Net message from client  UPDATE pago_pendiente SET estado = 'COBRANDO' WHERE id_pago =
+
+
+       SID START_TIME		 USED_UBLK  USED_UREC STATUS
+---------- -------------------- ---------- ---------- ----------------
+       175 12/07/26 09:36:17		 1	    1 ACTIVE
+
+
+   ID_PAGO ESTADO
+---------- ----------
+	 1 PENDIENTE
+	 2 PENDIENTE
+	 3 PENDIENTE
+	 4 PENDIENTE
+	 5 PENDIENTE
+	 6 PENDIENTE
+	 7 COMISION
+
+7 rows selected.
+
+
+NAME
+--------------------------------------------------------------------------------
+VALUE
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+max_idle_blocker_time
+0
+
+ddl_lock_timeout
+0
+
+

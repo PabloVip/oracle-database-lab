@@ -1,0 +1,17 @@
+== EVIDENCIA alumno=E065 hora=2026-12-07T09:37:41Z origen=t8/INC-807_8_prevencion
+== EVIDENCIA contenedor=97a77b58859a dbid=1509902213 arranque=2026-12-07T09:34:15 scn=5429515
+
+Session altered.
+
+
+System altered.
+
+
+NAME
+--------------------------------------------------------------------------------
+VALUE
+--------------------------------------------------------------------------------
+max_idle_blocker_time
+5
+
+
